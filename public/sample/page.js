@@ -183,7 +183,7 @@ const EVENTS = [
   ['2013', '词变成了一串数字', 'word2vec 从大量文字里算出每个词的位置，意思相近的词会靠在一起。', '论文：word2vec', 'https://arxiv.org/abs/1301.3781'],
   ['2017', 'Transformer 让它同时看全文', '过去的模型要从左到右一个个读。新结构只用“注意力”，每个词都能直接看到别的词，训练也快得多。', '论文：Attention Is All You Need', 'https://arxiv.org/abs/1706.03762'],
   ['2020', 'GPT-3 把规模推到 1750 亿参数', '同样是猜下一个词，规模大了以后，只要在开头给几个例子，它就能照着做新任务。', '论文：Language Models are Few-Shot Learners', 'https://arxiv.org/pdf/2005.14165'],
-  ['2022', 'ChatGPT 开放给所有人', '11 月 30 日上线。模型被训练成按对话的方式回答，普通人第一次能直接和它聊天。', 'OpenAI：Introducing ChatGPT', 'https://openai.com/index/chatgpt/'],
+  ['2022', 'ChatGPT 开放给所有人', '11 月 30 日上线。模型被训练成按对话的方式回答，能接着上文追问，也会承认自己说错。', 'OpenAI：Introducing ChatGPT', 'https://openai.com/index/chatgpt/'],
   ['2024', '诺贝尔物理学奖颁给神经网络', '霍普菲尔德和辛顿获奖，理由是他们为人工神经网络的机器学习打下了基础。', '诺贝尔奖官网', 'https://www.nobelprize.org/prizes/physics/2024/press-release/'],
   ['2025', 'DeepSeek-R1 先想再答', '论文说明，只用奖励答对的方式训练，模型也会自己学着写出一步步的推理。', '论文：DeepSeek-R1', 'https://arxiv.org/abs/2501.12948'],
 ];
