@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>它每次只写下一个字 · AI 怎么写字</title>
+<meta name="description" content="在网页里看一个真的小语言模型猜下一个字，弄懂 AI 为什么会写、为什么会写错。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">AI 怎么写字</a>
+  <nav aria-label="本页目录"><a href="#far">看多远</a><a href="#bold">胆子</a><a href="#wrong">写错</a><a href="#history">来路</a></nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="t">
+  <div class="sheet" id="sheet">
+    <h1 id="t" class="row title"></h1>
+    <div id="lines" role="img" aria-label="一个小语言模型正在稿纸上逐字写作，每个字上方是它当时的把握"></div>
+  </div>
+  <div class="desk">
+    <div class="pick">
+      <p class="hint" id="hint">下一个字，它在这几个里面挑。你也可以替它选。</p>
+      <div class="cands" id="cands"></div>
+    </div>
+    <div class="acts">
+      <button id="pause" type="button">停笔</button>
+      <button id="again" type="button">换一张纸</button>
+    </div>
+  </div>
+  <p class="note">稿纸上写字的是一个真的语言模型，就在你的浏览器里运行。它很小，只读过这里和另外两个科普网站的 <span id="count">约三万</span> 字，所以常写出半通不通的句子。红字上方的数字，是它写那个字时的把握。</p>
+</section>
+
+<section class="part" id="far">
+  <div class="say">
+    <h2>看得越远，写得越像</h2>
+    <p>同一个模型，同一个开头。唯一的差别，是它落笔前能回头看几个字。</p>
+    <p>只看一个字，它连词都拼不稳。看到三四个字，句子就顺了，不过它读过的书太少，顺的时候多半是在背原文。带底色的字，就是连着八个字以上和原文一样的地方。</p>
+    <p>今天的大模型能回头看几十万字，读过的文字也多得多，所以它不用背，也能接得下去。</p>
+    <button type="button" id="rewrite">重写一遍</button>
+  </div>
+  <div class="ladder" id="ladder"></div>
+</section>
+
+<section class="part" id="bold">
+  <div class="say">
+    <h2>它也可以胆子大一点</h2>
+    <p>每次挑字时，模型可以总选把握最大的，也可以偶尔选个冷门的。这个旋钮叫“温度”。</p>
+    <p>往左拧，稳妥，也容易车轱辘话。往右拧，新鲜，也容易跑偏。</p>
+    <label class="dial"><span>稳妥</span><input id="temp" type="range" min="0.2" max="2.4" step="0.1" value="1" aria-label="温度"><span>大胆</span></label>
+  </div>
+  <div class="bars" id="bars" aria-live="polite"></div>
+</section>
+
+<section class="part" id="wrong">
+  <div class="say">
+    <h2>写得顺，不等于写得对</h2>
+    <p>回头看上面的稿纸：每一步它只在问“接哪个字最像”，从头到尾没有问过“这是真的吗”。</p>
+    <p>大模型的起点也是这样。所以它会用很有把握的语气，写出不存在的书名、日期和数字。现在的产品会加上联网查资料、反复检查这些步骤，出错会少，但不会消失。</p>
+  </div>
+  <ol class="rules">
+    <li><b>要紧的数字</b>去原始出处再看一眼，比如药量、金额、日期。</li>
+    <li><b>让它给出处</b>，然后真的点开，看那一页有没有这句话。</li>
+    <li><b>把材料给它</b>，让它照着材料写，比让它凭印象写可靠。</li>
+  </ol>
+</section>
+
+<section class="history" id="history">
+  <h2>这个猜字游戏，玩了七十多年</h2>
+  <ol id="events"></ol>
+  <p class="note">每一条都能点开出处。核对日期：2027 年 1 月 2 日。</p>
+</section>
+
+<section class="now">
+  <h2>现在该用哪个模型？</h2>
+  <p>这一页不写，因为写下来很快就会过期。价格和型号放在另一张每天自动更新的表里。</p>
+  <a class="go" href="https://pricing.pddshop.cc/">去看模型价格表</a>
+</section>
+</main>
+<footer><p>语料来自 AI Navigator、知识图谱和异词元三个站点的文章。页面不收集任何输入。</p></footer>
+<script src="./page.js" type="module"></script>
+</body>
+</html>
