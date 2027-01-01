@@ -52,7 +52,7 @@ function draw(d) {
 }
 
 // 稿纸
-const ROWS = 4;
+const ROWS = () => (cols() > 10 ? 3 : 5);
 let ctx = [], n = 0, timer = 0, running = true, seen = false;
 
 function cell(t, cls, p) {
@@ -71,8 +71,7 @@ function blankRow(tag = 'div') {
 
 function title() {
   const h = $('t'); h.replaceChildren(); h.setAttribute('aria-label', TITLE);
-  const pad = cols() > 10 ? 2 : 0;
-  for (let i = 0; i < cols(); i++) h.append(cell(TITLE[i - pad] || '', ''));
+  for (let i = 0; i < 10; i++) h.append(cell(TITLE[i] || '', ''));
 }
 
 const at = (i) => $('lines').children[Math.floor(i / cols())]?.children[i % cols()];
@@ -81,7 +80,7 @@ function put(t, cls, p) { at(n)?.replaceWith(cell(t, cls, p)); n++; ctx.push(t);
 
 function sheet() {
   clearTimeout(timer);
-  $('lines').replaceChildren(...Array.from({ length: ROWS }, () => blankRow()));
+  $('lines').replaceChildren(...Array.from({ length: ROWS() }, () => blankRow()));
   n = 2; ctx = [];
   const s = STARTS[Math.floor(Math.random() * STARTS.length)];
   split(s).join('').split('').forEach((t) => put(t, 'seed'));
@@ -89,7 +88,7 @@ function sheet() {
 }
 
 function offer() {
-  const full = n >= ROWS * cols();
+  const full = n >= ROWS() * cols();
   const d = full ? [] : dist(ctx, 2);
   $('cands').replaceChildren(...d.slice(0, 5).map(([t, p]) => {
     const b = document.createElement('button'); b.type = 'button';
@@ -114,7 +113,7 @@ function wait() {
 
 function write(t, p, you) {
   put(t, you ? 'ai you' : 'ai', p);
-  if ('。？！'.includes(t) && n < ROWS * cols()) {
+  if ('。？！'.includes(t) && n < ROWS() * cols()) {
     // 句号后另起一句，从读过的句子开头里挑一个字
     const starts = toks.filter((x, i) => toks[i - 1] === '\n' && x.length === 1);
     put(starts[Math.floor(Math.random() * starts.length)], 'seed');
@@ -199,7 +198,7 @@ $('events').replaceChildren(...EVENTS.map(([y, h, d, s, u]) => {
 }));
 
 title();
-$('lines').replaceChildren(...Array.from({ length: ROWS }, () => blankRow()));
+$('lines').replaceChildren(...Array.from({ length: ROWS() }, () => blankRow()));
 fetch('./corpus.txt').then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }).then((raw) => {
   learn(raw);
   $('count').textContent = `${(raw.match(/[\u4e00-\u9fff]/g).length / 10000).toFixed(1)} 万`;
