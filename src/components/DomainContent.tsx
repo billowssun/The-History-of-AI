@@ -67,23 +67,6 @@ const DomainContent = memo(function DomainContent({ activeDomain }: DomainConten
         ) : (
           <div className="mb-8 sm:mb-10">{renderNarrative(activeDomain?.principles?.content)}</div>
         )}
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 pt-6 sm:pt-8 border-t border-slate-100 dark:border-slate-700">
-          {activeDomain?.stats?.map((stat) => {
-            const displayValue = stat.display ? stat.display : stat.unit ? `${stat.value}${stat.unit}` : `${stat.value}%`;
-            const barWidth = Math.min(stat.value, 100);
-            return (
-            <div key={stat.id} className="space-y-2 sm:space-y-3">
-              <div className="flex justify-between items-center text-[10px] sm:text-xs font-black text-slate-500 uppercase tracking-wider sm:tracking-widest">
-                <span className="truncate mr-2">{stat.label}</span>
-                <span className="text-slate-900 dark:text-slate-200 shrink-0">{displayValue}</span>
-              </div>
-              <div className="h-2 sm:h-2.5 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
-                <div className={`h-full ${styles.bgMain} rounded-full transition-all duration-1000 ease-out`} style={{width: `${barWidth}%`}}></div>
-              </div>
-            </div>
-          )})}
-        </div>
       </div>
     </section>
   );

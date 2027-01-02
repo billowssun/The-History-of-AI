@@ -19,11 +19,6 @@ export const domainsData: Domain[] = [
       { label: 'architecture', value: 'MoE 混合专家' },
       { label: 'reasoning', value: 'System 2 思维链' },
     ],
-    stats: [
-      { id: 'math', label: '数学竞赛级推理', value: 95 },
-      { id: 'code', label: '代码生成可用度', value: 92 },
-      { id: 'context', label: '长文档理解', value: 96 },
-    ],
     scenarios: [
       {
         icon: 'FileText',
@@ -372,14 +367,14 @@ export const domainsData: Domain[] = [
         desc: 'OpenAI 通过基于人类反馈的强化学习 (RLHF) 微调 GPT-3.5，让模型学会回答得礼貌、有用、不乱说。5 天破百万用户，AI 第一次真正走进普通人生活。',
       },
       {
-        year: '2024',
+        year: '2024.09-2025.01',
         title: 'o1 与 R1：推理模型崛起',
-        desc: 'OpenAI o1 和 DeepSeek R1 让模型在回答前先生成大量"内心独白"自我推演，复杂数学和编程能力暴涨。AI 从"快思考"走向"慢思考"。',
+        desc: '2024 年 9 月的 OpenAI o1 和 2025 年 1 月的 DeepSeek R1 让模型在回答前先生成大量"内心独白"自我推演，复杂数学和编程能力暴涨。AI 从"快思考"走向"慢思考"。',
       },
       {
         year: '2025-2026',
         title: 'MoE 与 Agent 时代',
-        desc: '万亿参数 MoE 模型 (DeepSeek-V3、Llama 3.3) 让性能和成本同时改善；AI 不再只是问答工具，而开始作为 Agent 自主完成长程任务，与代码、搜索、浏览器深度融合。',
+        desc: 'MoE 架构的大模型 (如 6710 亿参数的 DeepSeek-V3) 让性能和成本同时改善；AI 不再只是问答工具，而开始作为 Agent 自主完成长程任务，与代码、搜索、浏览器深度融合。',
       },
     ],
   },
@@ -400,11 +395,6 @@ export const domainsData: Domain[] = [
       { label: 'generation', value: '实时毫秒级出图' },
       { label: 'control', value: '骨骼与光影精准约束' },
       { label: 'fidelity', value: '4K 原生一致性' },
-    ],
-    stats: [
-      { id: 'realism', label: '照片级逼真度', value: 96 },
-      { id: 'prompt', label: '复杂指令遵循', value: 90 },
-      { id: 'speed', label: '端侧实时帧率', value: 75 },
     ],
     scenarios: [
       {
@@ -523,7 +513,7 @@ export const domainsData: Domain[] = [
             type: '文字排版特化模型',
             status: '闭源',
             features: ['惊艳的字体融入', '海报设计极强', '插画风佳'],
-            specs: { '文字准确率': '几乎 100%', '美学': '强', '速度': '快' },
+            specs: { '文字准确率': '强', '美学': '强', '速度': '快' },
             suitability: '一句话：想做带字的海报、文化衫图案？它能把文字毫无违和感地融入任何画面里。',
             url: 'https://ideogram.ai/',
           },
@@ -576,8 +566,8 @@ export const domainsData: Domain[] = [
             name: 'Firefly Image 3',
             type: '商用级安全引擎',
             status: '闭源',
-            features: ['版权绝对安全', 'PS/AI 原生集成', '智能扩图/消除'],
-            specs: { '版权安全': '100% 免责', '生态': 'Adobe 全家桶' },
+            features: ['主打可商用', 'PS/AI 原生集成', '智能扩图/消除'],
+            specs: { '版权安全': '面向商用', '生态': 'Adobe 全家桶' },
             suitability: '一句话：大企业最放心的选择，训练数据全有版权，绝不用担心吃官司。',
             url: 'https://firefly.adobe.com/',
           },
@@ -669,8 +659,8 @@ export const domainsData: Domain[] = [
       },
       {
         year: '2026',
-        title: '3D 隐空间打通',
-        desc: '从单张图片到 3D 网格、法线贴图、多视角一致性的一键生成成为可能。游戏资产工业的生产成本被压到原来的几十分之一。',
+        title: '从一张图到 3D 模型',
+        desc: '用一张图片就能生成可以转着看的 3D 模型，质量还需要人工修整，游戏和设计行业在尝试用它做初稿。',
       },
     ],
   },
@@ -691,11 +681,6 @@ export const domainsData: Domain[] = [
       { label: 'duration', value: '分钟级连贯生成' },
       { label: 'camera', value: '六轴运镜控制' },
       { label: 'physics', value: '时空物理一致性' },
-    ],
-    stats: [
-      { id: 'consistency', label: '角色时空一致性', value: 92 },
-      { id: 'motion', label: '动作连贯度', value: 88 },
-      { id: 'quality', label: '原生分辨率', value: 90 },
     ],
     scenarios: [
       {
@@ -951,12 +936,12 @@ export const domainsData: Domain[] = [
       {
         year: '2025',
         title: '可控运镜与笔刷重绘',
-        desc: '六轴镜头控制、参考图驱动、局部运动笔刷成为各大模型标配。AI 视频正式进入工业流水线，影视前期分镜成本暴跌。',
+        desc: '六轴镜头控制、参考图驱动、局部运动笔刷成为各大模型标配。AI 视频正式进入工业流水线，影视前期常用它来做分镜预览。',
       },
       {
         year: '2026',
         title: '实时互动视频',
-        desc: 'AI 视频不再是"生成完就定型"——通过语音和手柄实时输入即可改变正在生成的剧情。游戏、直播、教育领域开始大规模重构。',
+        desc: '研究者在尝试边看边改：用语音或手柄输入，画面跟着变化。目前多是演示，离日常使用还有距离。',
       },
     ],
   },
@@ -977,11 +962,6 @@ export const domainsData: Domain[] = [
       { label: 'zero-shot', value: '3 秒语音即刻克隆' },
       { label: 'emotion', value: '多模态情感注入' },
       { label: 'fidelity', value: '录音室级音质' },
-    ],
-    stats: [
-      { id: 'clone', label: '音色还原度', value: 97 },
-      { id: 'music', label: '编曲合理性', value: 92 },
-      { id: 'latency', label: '实时双工延迟低', value: 90 },
     ],
     scenarios: [
       {
@@ -1226,8 +1206,8 @@ export const domainsData: Domain[] = [
       },
       {
         year: '2026',
-        title: '声纹水印成为标配',
-        desc: 'C2PA、SynthID 等溯源水印进入主流模型，AI 生成音频可被检测溯源。',
+        title: '给 AI 声音加水印',
+        desc: 'C2PA、SynthID 这类标记技术让一部分 AI 音频可以查到来源，但不是所有工具都会加。',
       },
     ],
   },
@@ -1248,11 +1228,6 @@ export const domainsData: Domain[] = [
       { label: 'autonomy', value: '长程任务自治' },
       { label: 'tools', value: '全链路 API 调用' },
       { label: 'physics', value: '空间物理直觉' },
-    ],
-    stats: [
-      { id: 'success', label: '复杂任务成功率', value: 80 },
-      { id: 'planning', label: '多步规划能力', value: 88 },
-      { id: 'vision', label: '物理空间识别', value: 92 },
     ],
     scenarios: [
       {
@@ -1492,12 +1467,12 @@ export const domainsData: Domain[] = [
       {
         year: '2025',
         title: '人形机器人进工厂',
-        desc: 'Figure 02 在 BMW 工厂上岗，Tesla Optimus 量产线启动，Unitree G1 进入科研机构。"数字大脑掌控物理躯体"成为现实。',
+        desc: 'Figure 02 在宝马工厂试用，Unitree G1 被不少科研机构买去做实验。多数机器人还在试点阶段。',
       },
       {
         year: '2026',
-        title: '系统级 Agent 与 AGI 前夜',
-        desc: 'Manus、Devin 等"超级软件工程师"能自己读文档、写代码、跑测试、修 bug。完全自主的长程任务 AI 进入千行百业。',
+        title: 'Agent 开始做长任务',
+        desc: 'Manus、Devin 这类工具能自己读文档、写代码、跑测试、修 bug，但复杂任务仍会出错，需要人检查。',
       },
     ],
   },
@@ -1518,11 +1493,6 @@ export const domainsData: Domain[] = [
       { label: 'interconnect', value: 'TB 级片间互联' },
       { label: 'memory', value: 'HBM3e 内存墙突破' },
       { label: 'efficiency', value: '极限 TFLOPS 能效' },
-    ],
-    stats: [
-      { id: 'bandwidth', label: '显存带宽利用率', value: 90 },
-      { id: 'cluster', label: '万卡集群加速比', value: 95 },
-      { id: 'pue', label: '液冷数据中心 PUE', value: 95, display: '1.10' },
     ],
     scenarios: [
       {
@@ -1762,7 +1732,7 @@ export const domainsData: Domain[] = [
       {
         year: '2025',
         title: '万卡-十万卡集群',
-        desc: 'xAI Colossus、Meta、微软部署 10 万卡 GPU 集群，单集群电力消耗超过中型城市。AI 算力进入"超级计算机"时代。',
+        desc: 'xAI Colossus、Meta、微软部署 10 万卡 GPU 集群，一个集群的用电量以百兆瓦计，供电成了选址的首要条件。',
       },
       {
         year: '2026',
@@ -1817,11 +1787,11 @@ export const generalTimeline: GeneralTimelineItem[] = [
   {
     year: '2025',
     title: '推理期算力革命',
-    desc: 'DeepSeek R1、OpenAI o1 等让模型学会"先思考再回答"。行业重心从"砸钱预训练"转向"让 AI 多想一会儿"。',
+    desc: 'DeepSeek R1 公开了训练方法，让"先思考再回答"的模型迅速普及。行业重心从"砸钱预训练"转向"让 AI 多想一会儿"。',
   },
   {
     year: '2026',
-    title: '走向 AGI 的前夜',
-    desc: 'AI 从屏幕走向物理世界。完全自主的"超级软件工程师"和双足人形机器人进入千行百业，人类开始严肃面对劳动力重塑的命题。',
+    title: 'AI 开始动手做事',
+    desc: 'AI 从屏幕走向物理世界。能独立完成长任务的编程助手和人形机器人开始进入工作场所，人们开始认真讨论它们会怎样改变工作。',
   },
 ];

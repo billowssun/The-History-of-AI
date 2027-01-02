@@ -3,8 +3,8 @@ import { Clock, MousePointer2, Infinity as InfinityIcon, ShieldCheck, Globe } fr
 import type { FooterFeature, GeneralTimelineItem } from '../types';
 
 const FOOTER_FEATURES: FooterFeature[] = [
-  { icon: <ShieldCheck className="text-indigo-500 dark:text-indigo-400 w-5 h-5" />, title: "权威数据同步", desc: "TRACKING GLOBAL LAB DATA" },
-  { icon: <Globe className="text-emerald-500 dark:text-emerald-400 w-5 h-5" />, title: "全球视野同步", desc: "SYNCED WITH SILICON VALLEY & SHENZHEN" },
+  { icon: <ShieldCheck className="text-indigo-500 dark:text-indigo-400 w-5 h-5" />, title: "整理时间", desc: "2026 年 4 月" },
+  { icon: <Globe className="text-emerald-500 dark:text-emerald-400 w-5 h-5" />, title: "模型版本", desc: "多为 2024 到 2025 年初" },
   { icon: <InfinityIcon className="text-amber-500 dark:text-amber-400 w-5 h-5" />, title: "开源未来共建", desc: "向所有 AI 开源贡献者致敬" }
 ];
 
@@ -20,8 +20,8 @@ const FooterTimeline = memo(function FooterTimeline({ generalTimeline }: FooterT
           <div className="flex items-center gap-3 sm:gap-4">
             <div className="bg-slate-900 dark:bg-indigo-500 p-2.5 sm:p-3 rounded-xl sm:rounded-2xl shadow-xl shadow-slate-200 dark:shadow-slate-950 shrink-0"><Clock className="w-5 h-5 sm:w-6 sm:h-6 text-white" aria-hidden="true" /></div>
             <div>
-              <h3 className="text-lg sm:text-xl lg:text-2xl font-black text-slate-900 dark:text-white tracking-tight italic">AI 行业宏大编年录</h3>
-              <p className="text-[10px] sm:text-xs font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest mt-0.5 sm:mt-1">Universal AI Chronicle • Global Milestones</p>
+              <h3 className="text-lg sm:text-xl lg:text-2xl font-black text-slate-900 dark:text-white tracking-tight italic">AI 大事年表</h3>
+              <p className="text-[10px] sm:text-xs font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest mt-0.5 sm:mt-1">从 1950 到现在</p>
             </div>
           </div>
           <div className="text-[10px] sm:text-xs font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest flex items-center gap-2 sm:gap-3 bg-slate-50 dark:bg-slate-800 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-slate-100 dark:border-slate-700 shadow-inner"><MousePointer2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-indigo-500 dark:text-indigo-400" aria-hidden="true" /> 向右滑动追溯历史</div>
@@ -62,7 +62,7 @@ const FooterTimeline = memo(function FooterTimeline({ generalTimeline }: FooterT
         
         <div className="mt-8 sm:mt-12 text-center">
           <p className="text-[10px] sm:text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-relaxed">
-            数据截止日期: 2026 年 4 月 · 内容仅供参考 · 版本号为基于行业趋势的合理推测
+            个人整理的科普资料，仅供参考。模型更新很快，最新版本以各家官网为准。
           </p>
         </div>
       </div>

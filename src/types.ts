@@ -49,14 +49,6 @@ export interface TechSpec {
   value: string;
 }
 
-export interface Stat {
-  id: string;
-  label: string;
-  value: number;
-  unit?: string;
-  display?: string;
-}
-
 export interface HistoryItem {
   year: string;
   title: string;
@@ -75,7 +67,6 @@ export interface Domain {
     simple?: string;
   };
   techSpecs: TechSpec[];
-  stats: Stat[];
   scenarios?: Scenario[];
   vendors: Vendor[];
   history: HistoryItem[];

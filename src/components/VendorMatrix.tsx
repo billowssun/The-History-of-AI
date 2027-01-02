@@ -136,7 +136,8 @@ const VendorMatrix = memo(function VendorMatrix({ activeDomain, activeVendor, se
           ))}
         </div>
       </div>
-      
+      <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">这里收录的多是 2024 到 2025 年初的版本，现在可能已有新版，以官网为准。</p>
+
       {content}
     </section>
   );

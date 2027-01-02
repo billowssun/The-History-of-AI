@@ -23,7 +23,7 @@ const Header = memo(function Header({ domainsData, activeDomain, onDomainChange 
           </div>
           <div className="hidden sm:block">
             <h1 className="text-base lg:text-xl font-black text-slate-900 dark:text-white tracking-tighter leading-none">AI NAVIGATOR</h1>
-            <p className="text-[10px] lg:text-[11px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest mt-0.5 sm:mt-1">2026 Edition</p>
+            <p className="text-[10px] lg:text-[11px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest mt-0.5 sm:mt-1">AI 行业导航</p>
           </div>
         </div>
 
